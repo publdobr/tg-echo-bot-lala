@@ -3,7 +3,7 @@ module.exports = function registerEchoHandler(bot) {
   bot.on('text', (ctx) => {
     const text = ctx.message?.text || '';
     if (!text.trim()) return;
-    return ctx.reply(`Эхо-питер: ${text} — сказано достойно, мать его.`);
+    return ctx.reply(`Эхо: ${text} — си, аміго, так и будет.`);
   });
 
   // Avoid crashes on non-text updates
